@@ -331,7 +331,7 @@ MIT License — Free to use, modify, and distribute with attribution.
 
 <div align="center">
 
-### Ayush Isamaliya
+### Vaidehi Vyas
 
 [![GitHub](https://img.shields.io/badge/GitHub-yourhandle-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/isamaliya16)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ayush-isamaliya-686533312/)
@@ -365,6 +365,8 @@ Special thanks to the following resources and communities that made this project
 ---
 
 🎥 **Project Demo / Explanation:** [View on Google Drive](https://drive.google.com/file/d/1u_N015m9F91ZuHdXP82zFMfS9VZGv7RY/view?usp=sharing)
+
+🎥 **Additional Resource:** [View on Google Drive](https://drive.google.com/file/d/1oZHc4oH8cJYR25lSyg3V3kKNgQUrvUYy/view?usp=sharing)
 
 ---
 
